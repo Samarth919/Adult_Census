@@ -1,0 +1,2 @@
+# Keep the notebook from dominating GitHub's language stats.
+*.ipynb linguist-detectable=false
